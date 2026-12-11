@@ -28,4 +28,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/parthaps9092-design/Python/tree/main/1672-richest-customer-wealth/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/parthaps9092-design/Python/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
