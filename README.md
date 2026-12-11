@@ -7,6 +7,7 @@
 | [0035-search-insert-position](https://github.com/parthaps9092-design/Python/tree/main/0035-search-insert-position/) | Easy |
 | [0217-contains-duplicate](https://github.com/parthaps9092-design/Python/tree/main/0217-contains-duplicate/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/parthaps9092-design/Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/parthaps9092-design/Python/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -23,4 +24,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/parthaps9092-design/Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/parthaps9092-design/Python/tree/main/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
